@@ -28,7 +28,7 @@
 
 ### 👋 About Me
 
-Aspiring Professional Software Engineer with hands-on experience across full-stack development, backend systems, databases, and cloud infrastructure. I care about building scalable, production-ready software and staying close to the tools shaping how software gets built today — from cloud-native architecture to AI-assisted development workflows like Claude Code and Codex.
+Software Engineer with hands-on experience across full-stack development, backend systems, databases, and cloud infrastructure. I care about building scalable, production-ready software and staying close to the tools shaping how software gets built today — from cloud-native architecture to AI-assisted development workflows like Claude Code and Codex.
 
 Strong foundation in programming fundamentals, fast at picking up new stacks, and driven by clean engineering practices over shortcuts.
 
@@ -169,8 +169,8 @@ An IoT-based smart door lock system with RFID-enabled access control, real-time 
 
 ```yaml
 Current Focus:
-  Learning: ["Python", "OpenCV"]
-  Building: ["Scalable full-stack applications", "Backend systems with Node.js & Express"]
+  Learning: ["Kernel Development", "Hardware"]
+  Building: ["Kernel Extension Drivers for Hackintoshes", "Backend systems with Node.js & Express"]
   Exploring: ["DevOps automation", "Agentic developer tooling", "Computer Vision"]
   Open To: ["Full Stack Engineering roles", "Backend Engineering roles", "Collaborative OSS projects"]
 ```
